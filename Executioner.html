@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The temple of Crota</title>
+</head>
+<body>
+    <audio autoplay src="./Destiny The Dark Below Soundtrack - Crota's End, Lamps_Thrall Encounter [zXPJ6C52Jes].mp3"></audio>
+    <link rel="stylesheet" href="./Crota.css">
+    <div id="hive-background"></div>
+    <center><h1 class="hive-title">We fled from the moon because of him, and he's the reason we have returned</h1>
+     <img src="./destiny-2-crotas-end-800x800.jpg" alt="">
+    <h2>Who is Crota</h2>
+    <p>Crota is one of the many antagonistic forces we find in Destiny, knight god of the hive and raid boss of the End of Crota</p>
+    <h2>Lore</h2>
+    <p>Crota is the son of Oryx, the taken king, alongside his two sisters Ir Anuk and Ir Halak, the deathsingers. <br>
+        He was concived with the idea of increasing his fathers tribute, which in the hive is the main source of power <br>
+        Crota is also the reason the Vex arrived to Sol, while his father was away, Savathûn, Hive god of deceit and sister to Oyrx, tricked the prince to open a gate that let the vex board his father's dreadnaught<br>
+        For days, the Vex invaded the dreadnaught, until Oryx returned killing hordes after hordes of Vex, sending them away, but before the gate closed he grabbed Crota and threw him through the portal asking him to return victorious or die trying <br>
+        Crota returned to his father after years of battle against the vex, where he proved his worth and returned to his father's court. <br>
+        With the help of his sisters he created the oversoul, a powerful device that allowed to channel the death song at will of it's bearer, killing anyone who heard it. <br>
+        His temple was built over the surface of our moon, a maze of tunnels and dead that ventures down into the deepest pits of the storms eye, a place so dangerous it is know as The hellmouth.</p>
+    <h2>His defeat</h2>
+    <p>Crota would find his demise at the hands of 6 guardians who entered his throne world and took him down using the swords of his own knights, his death however brought a far more dangerous threat to our system, Oryx, enraged by the killing of his son brought his dreadnaught to the rings of saturn, not to conquer, not to claim, but to take revenge against those who killed his son.</p>
+    <h2>Why do I love Crota so much?</h2>
+    <p>Crota was the main antagonist of the Dark below expansion for Destiny, which placed one of my favourite enemy factions to the spotlight, his design, his story, his power, tittles, despite being one of the dumbest gods of this game, he was capable of catching my attention since the first time his name was pronounced.</p>
+    <h2>The infamous Crota Cheese</h2>
+    <p>If you've interacted in any way with the destiny franchise it's probable you've heard about the crota cheese from the original raid, a raid that was originally part of a much larger one, and that was later poorly executed, a raid so easy that players with enough skill were able to solo it. <br>
+    The original destiny used P2P conection to play with other players, meaning that if the leader disconnected the game wouldn't be able to register things correctly to send them to the server. <br>
+    The players took the swords and right when Crota kneeled down the leader disconnected his router, causing Crota to stay kneeled for the rest of the encounter, making it even more of a joke than he already was, becoming the most laughed on boss from the franchise/p>
+    <h2>The revenge</h2>
+    <p>The destiny team had to remaster Crota's end for Destiny 2, so they decided to make the raid ten times worse for the players, turning a meme into the longest day 1 of destiny's history as a franchise./p>
+    </center>
+
+
+  <div id="hive-background"></div>
+
+  <script src="./runes.js">
+    document.addEventListener("DOMContentLoaded", () => {
+      const container = document.getElementById("hive-background");
+      
+      const runeImages = [
+        "Runas/1.png",
+        "Runas/2.png",
+        "Runas/3.png",
+        "Runas/4.png",
+        "Runas/5.png",
+        "Runas/6.png",
+        "Runas/7.png",
+        "Runas/8.png",
+        "Runas/9.png",
+        "Runas/10.png"
+        
+      ];
+      
+      const maxRunes = 20;
+
+      for (let i = 0; i < maxRunes; i++) {
+        const rune = document.createElement("img");
+        rune.classList.add("hive-rune");
+        
+        rune.src = runeImages[Math.floor(Math.random() * runeImages.length)];
+        rune.alt = "Runa de la Colmena";
+        
+        rune.style.left = `${Math.random() * 95}vw`;
+        
+        const randomWidth = Math.random() * (50 - 25) + 25;
+        rune.style.width = `${randomWidth}px`;
+        
+        rune.style.animationDelay = `${Math.random() * 15}s`;
+        rune.style.animationDuration = `${Math.random() * (22 - 12) + 12}s`;
+
+        container.appendChild(rune);
+      }
+    });
+  </script>
+</body>
+
+</body>
+</html>

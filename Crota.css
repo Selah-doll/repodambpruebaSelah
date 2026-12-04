@@ -1,0 +1,110 @@
+body {
+    background-color: rgb(55, 95, 15);
+    background-image:url(./wp10806279.jpg);
+    background-size: cover;
+}
+h1{
+    color: rgb(0, 192, 0);
+    font: bolder;
+    background-color: rgba(0, 0, 0, 0.411);
+}
+p{
+    color: rgb(0, 192, 0);
+    background-color: rgba(0, 0, 0, 0.411);
+}
+h2{
+    color: rgb(0, 192, 0);
+    background-color: rgba(0, 0, 0, 0.411);
+}
+#hive-background {
+    position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999; 
+  pointer-events: none; 
+}
+
+.hive-rune {
+  position: absolute;
+  bottom: -60px;
+  width: 45px; 
+  height: auto;
+  opacity: 0.35;
+  user-select: none;
+  pointer-events: auto !important; 
+  transition: opacity 0.3s ease, filter 0.3s ease;
+  animation: floatUp 15s linear infinite;
+  will-change: filter, transform;
+  transform: translateZ(0);
+  
+  transition: opacity 0.3s ease, filter 0.3s ease, transform 0.2s ease;
+  animation: floatUp 15s linear infinite;
+
+  filter: invert(65%) sepia(90%) saturate(1200%) hue-rotate(85deg) brightness(1.1);
+  
+}
+
+.hive-rune:hover {
+  opacity: 1 !important; 
+  
+
+  filter: invert(65%) sepia(90%) saturate(2000%) hue-rotate(85deg) brightness(1.4)
+          drop-shadow(0 0 8px #18ff43) 
+          drop-shadow(0 0 25px #008f11) !important; 
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) translateX(0);
+  }
+  100% {
+    transform: translateY(-115vh) translateX(60px);
+  }
+  
+}
+
+
+.hive-title {
+  color: #a3ffb4; 
+  text-align: center;
+  font-size: 3.5rem;
+  margin-top: 40px;
+  letter-spacing: 4px;
+  
+  animation: soulfirePulse 4s infinite ease-in-out;
+}
+
+@keyframes soulfirePulse {
+  0%, 100% {
+    opacity: 0.9;
+    text-shadow: 
+      0 0 4px #18ff43, 
+      0 0 10px #008f11;
+  }
+  45% {
+    opacity: 1;
+    text-shadow: 
+      0 0 10px #18ff43, 
+      0 0 25px #18ff43, 
+      0 0 45px #008f11, 
+      0 0 70px #004b0b;
+  }
+  48% {
+    opacity: 0.4;
+    text-shadow: 0 0 2px #008f11;
+  }
+  50% {
+    opacity: 0.9;
+    text-shadow: 
+      0 0 8px #18ff43, 
+      0 0 15px #008f11;
+  }
+  85% {
+    opacity: 1;
+    text-shadow: 
+      0 0 12px #18ff43, 
+      0 0 30px #008f11;
+  }
+}
